@@ -46,10 +46,23 @@ void min_of_two() {
     (void)m;
 }
 
+void integer_power() {
+    int base = 2, exp = 8;
+    int power = 1;
+    for (int i = 0; i < exp; ++i) power *= base;
+    (void)power;
+}
+
+void leading_zeros() {
+    unsigned int n = 0b000101u;
+    int zeros = 0;
+    while ((n & 1u) == 0u) { zeros += 1; n >>= 1; }
+    (void)zeros;
+}
+
 extern "C" int hidden_boulder();
-extern "C" void cedar_thicket();
-extern "C" void lunar_kite();
-extern "C" void placid_bridge();
+extern "C" void ivory_signal();
+extern "C" void silver_willow();
 
 int main() {
     text_length();
@@ -58,8 +71,9 @@ int main() {
     sum_evens();
     sort_small();
     min_of_two();
-    cedar_thicket();
-    lunar_kite();
-    placid_bridge();
+    integer_power();
+    leading_zeros();
+    ivory_signal();
+    silver_willow();
     return hidden_boulder();
 }
